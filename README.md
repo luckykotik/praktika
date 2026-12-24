@@ -105,6 +105,3 @@ Kivy рассчитан на Windows, Linux, macOS, Android и iOS. Однако
 Android — с использованием Buildozer/Android toolchain, iOS — на macOS с Xcode.
 Наличие общего Python-кода само по себе не означает, что мобильные сборки уже
 созданы или протестированы.
-=======
-# praktika
->>>>>>> 401de61a5fe70d47d1bd11af89649cda12420e0d
